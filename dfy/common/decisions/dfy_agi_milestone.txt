@@ -1,0 +1,39 @@
+DFY_category = {
+DFY_restore_agi_milestone = {
+        icon = generic_research
+        visible = { is_ai = no has_country_flag = DFY_online DFY_trait_agi_stage = yes
+        OR = { NOT = { has_global_flag = DFY_agi_world_first }
+            AND = { has_country_flag = DFY_agi_first_country NOT = { has_idea = DFY_open_source_victory } } } }
+        available = { is_ai = no has_country_flag = DFY_online DFY_trait_agi_stage = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_register_agi_breakthrough = yes DFY_show_agi_super_event = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_replay_agi_milestone = {
+        icon = DFY_appearance
+        visible = { is_ai = no has_country_flag = DFY_agi_first_country }
+        available = { is_ai = no NOT = { has_country_flag = DFY_agi_super_visible } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_show_agi_super_event = yes
+        hidden_effect = { remove_decision_on_cooldown = DFY_replay_agi_milestone } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_debug_agi_super_preview = {
+        icon = generic_research
+        visible = { is_ai = no is_debug = yes }
+        available = { is_ai = no NOT = { has_country_flag = DFY_agi_super_visible } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { set_country_flag = DFY_agi_super_visible
+        hidden_effect = { remove_decision_on_cooldown = DFY_debug_agi_super_preview } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

@@ -1,0 +1,14 @@
+DFY_trait_agi_stage = {
+        OR = { has_country_flag = DFY_finalized has_idea = DFY_spirit_3_full has_idea = DFY_spirit_3_controlled }
+    }
+    DFY_trait_iteration_stage = {
+        OR = { has_country_flag = DFY_iteration_done has_idea = DFY_spirit_2 }
+    }
+    DFY_leader_trait_active = { OR = { has_dynamic_modifier = { modifier = DFY_ai_trait_initial } has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } }
+    DFY_trait_growth_mismatch = {
+        is_ai = no has_country_flag = DFY_online
+        OR = { has_country_leader_with_trait = DFY_ai_leader_initial has_country_leader_with_trait = DFY_ai_leader_iterated has_country_leader_with_trait = DFY_ai_leader_agi
+AND = { DFY_trait_agi_stage = yes OR = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } has_dynamic_modifier = { modifier = DFY_ai_trait_initial } has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } }
+AND = { DFY_trait_agi_stage = no DFY_trait_iteration_stage = yes OR = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } has_dynamic_modifier = { modifier = DFY_ai_trait_initial } has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } }
+AND = { DFY_trait_agi_stage = no DFY_trait_iteration_stage = no OR = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_initial } } has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } }
+} }

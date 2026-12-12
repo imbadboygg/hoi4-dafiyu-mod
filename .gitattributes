@@ -1,0 +1,8 @@
+# 锁定 Steam 创意工坊 1.2.0 冻结 Mod 文件的原始字节，防止跨平台换行符转换
+dfy/** -text
+
+# 二进制资源
+*.dds binary
+*.png binary
+*.jpg binary
+*.jpeg binary

@@ -1,0 +1,443 @@
+every_possible_country = {
+    limit = { always = no }
+        generate_character = {
+            token_base = DFY_dafiyu_conservatism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = conservatism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_liberalism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = liberalism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_socialism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = socialism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_populism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = populism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_marxism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = marxism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_leninism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = leninism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_stalinism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = stalinism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_anti_revisionism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = anti_revisionism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_anarchist_communism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = anarchist_communism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_buddhist_socialism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = buddhist_socialism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_nazism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = nazism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_gen_nazism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = gen_nazism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_fascism_ideology
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = fascism_ideology
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_falangism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = falangism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_rexism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = rexism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_emperor_fascism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = emperor_fascism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_despotism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = despotism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_oligarchism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = oligarchism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_anarchism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = anarchism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_moderatism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = moderatism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_centrism
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = centrism
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+        generate_character = {
+            token_base = DFY_dafiyu_japan_militarism_ideology
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            country_leader = {
+                ideology = japan_militarism_ideology
+                expire = "1965.1.1.1"
+                traits = { DFY_agi_leader }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_advisor
+                allowed = { always = yes }
+                cost = 100
+                traits = { DFY_agi_advisor }
+            }
+        }
+}

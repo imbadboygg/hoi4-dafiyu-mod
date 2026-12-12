@@ -1,0 +1,83 @@
+DFY_init_propaganda = { if = { limit = { is_ai = no has_country_flag = DFY_online NOT = { has_country_flag = DFY_prop_initialized } } set_variable = { DFY_prop_cost_research = 50 }
+set_variable = { DFY_prop_cost_industry = 75 }
+set_variable = { DFY_prop_cost_construction = 75 }
+set_variable = { DFY_prop_cost_logistics = 75 }
+set_variable = { DFY_prop_cost_unity = 50 }
+set_variable = { DFY_prop_cost_army = 100 }
+set_variable = { DFY_prop_cost_air = 100 }
+set_variable = { DFY_prop_cost_navy = 75 }
+set_variable = { DFY_prop_slot_1 = 0 }
+set_variable = { DFY_prop_slot_2 = 0 }
+set_variable = { DFY_prop_slot_3 = 0 }
+set_country_flag = DFY_prop_initialized } }
+DFY_assign_propaganda_slot = { if = { limit = { NOT = { has_country_flag = DFY_prop_slot_1_busy } } set_variable = { DFY_prop_slot_1 = DFY_prop_selected } set_country_flag = { flag = DFY_prop_slot_1_busy value = 1 days = 90 } }
+else_if = { limit = { DFY_prop_slot_2_unlocked = yes NOT = { has_country_flag = DFY_prop_slot_2_busy } } set_variable = { DFY_prop_slot_2 = DFY_prop_selected } set_country_flag = { flag = DFY_prop_slot_2_busy value = 1 days = 90 } }
+else_if = { limit = { DFY_prop_slot_3_unlocked = yes NOT = { has_country_flag = DFY_prop_slot_3_busy } } set_variable = { DFY_prop_slot_3 = DFY_prop_selected } set_country_flag = { flag = DFY_prop_slot_3_busy value = 1 days = 90 } } }
+DFY_begin_prop_research = { if = { limit = { DFY_prop_ready_research = yes }
+            set_variable = { DFY_prop_selected = 1 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_research value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_research days = 90 }
+            add_to_variable = { DFY_prop_cost_research = 25 }
+            clamp_variable = { var = DFY_prop_cost_research max = 100 }
+        } }
+DFY_begin_prop_industry = { if = { limit = { DFY_prop_ready_industry = yes }
+            set_variable = { DFY_prop_selected = 2 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_industry value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_industry days = 90 }
+            add_to_variable = { DFY_prop_cost_industry = 25 }
+            clamp_variable = { var = DFY_prop_cost_industry max = 125 }
+        } }
+DFY_begin_prop_construction = { if = { limit = { DFY_prop_ready_construction = yes }
+            set_variable = { DFY_prop_selected = 3 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_construction value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_construction days = 90 }
+            add_to_variable = { DFY_prop_cost_construction = 25 }
+            clamp_variable = { var = DFY_prop_cost_construction max = 125 }
+        } }
+DFY_begin_prop_logistics = { if = { limit = { DFY_prop_ready_logistics = yes }
+            set_variable = { DFY_prop_selected = 4 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_logistics value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_logistics days = 90 }
+            add_to_variable = { DFY_prop_cost_logistics = 25 }
+            clamp_variable = { var = DFY_prop_cost_logistics max = 125 }
+        } }
+DFY_begin_prop_unity = { if = { limit = { DFY_prop_ready_unity = yes }
+            set_variable = { DFY_prop_selected = 5 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_unity value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_unity days = 90 }
+            add_to_variable = { DFY_prop_cost_unity = 25 }
+            clamp_variable = { var = DFY_prop_cost_unity max = 100 }
+        } }
+DFY_begin_prop_army = { if = { limit = { DFY_prop_ready_army = yes }
+            set_variable = { DFY_prop_selected = 6 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_army value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_army days = 90 }
+            add_to_variable = { DFY_prop_cost_army = 25 }
+            clamp_variable = { var = DFY_prop_cost_army max = 150 }
+        } }
+DFY_begin_prop_air = { if = { limit = { DFY_prop_ready_air = yes }
+            set_variable = { DFY_prop_selected = 7 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_air value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_air days = 90 }
+            add_to_variable = { DFY_prop_cost_air = 25 }
+            clamp_variable = { var = DFY_prop_cost_air max = 150 }
+        } }
+DFY_begin_prop_navy = { if = { limit = { DFY_prop_ready_navy = yes }
+            set_variable = { DFY_prop_selected = 8 }
+            DFY_assign_propaganda_slot = yes
+            set_country_flag = { flag = DFY_prop_lock_navy value = 1 days = 120 }
+            add_timed_idea = { idea = DFY_prop_navy days = 90 }
+            add_to_variable = { DFY_prop_cost_navy = 25 }
+            clamp_variable = { var = DFY_prop_cost_navy max = 125 }
+        } }
+DFY_prop_open_gallery = { set_variable = { DFY_prop_preview = 1 } set_country_flag = DFY_prop_preview_visible }
+DFY_prop_close_gallery = { clr_country_flag = DFY_prop_preview_visible }
+DFY_prop_next_poster = { add_to_variable = { DFY_prop_preview = 1 } if = { limit = { check_variable = { DFY_prop_preview > 8 } } set_variable = { DFY_prop_preview = 1 } } }
+DFY_prop_toggle_industry_art = { if = { limit = { has_country_flag = DFY_prop_industry_B } clr_country_flag = DFY_prop_industry_B } else = { set_country_flag = DFY_prop_industry_B } }

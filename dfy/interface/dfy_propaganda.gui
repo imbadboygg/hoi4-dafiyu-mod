@@ -1,0 +1,54 @@
+guiTypes = {
+        containerWindowType = { name = "DFY_prop_slots_window" position = { x = 0 y = 0 } size = { width = 390 height = 212 }
+    buttonType = { name = "DFY_prop_slot_1_open" position = { x = 8 y = 0 } quadTextureSprite = "GFX_DFY_prop_empty" buttonText = "" tooltip = "DFY_prop_slot_1_tt" clicksound = click_default }
+instantTextboxType = { name = "DFY_prop_slot_1_status" position = { x = 8 y = 171 } font = "hoi_16mbs" text = "[ROOT.DFYPropSlot1Status]" maxWidth = 112 maxHeight = 38 format = center }
+iconType = { name = "DFY_prop_slot_1_research" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_research_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_industry" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_industry_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_construction" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_construction_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_logistics" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_logistics_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_unity" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_unity_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_army" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_army_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_air" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_air_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_navy" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_navy_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_1_industry_b" position = { x = 8 y = 0 } spriteType = "GFX_DFY_prop_industry_b_small" alwaystransparent = yes }
+buttonType = { name = "DFY_prop_slot_2_open" position = { x = 132 y = 0 } quadTextureSprite = "GFX_DFY_prop_empty" buttonText = "" tooltip = "DFY_prop_slot_2_tt" clicksound = click_default }
+instantTextboxType = { name = "DFY_prop_slot_2_status" position = { x = 132 y = 171 } font = "hoi_16mbs" text = "[ROOT.DFYPropSlot2Status]" maxWidth = 112 maxHeight = 38 format = center }
+iconType = { name = "DFY_prop_slot_2_research" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_research_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_industry" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_industry_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_construction" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_construction_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_logistics" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_logistics_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_unity" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_unity_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_army" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_army_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_air" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_air_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_navy" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_navy_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_2_industry_b" position = { x = 132 y = 0 } spriteType = "GFX_DFY_prop_industry_b_small" alwaystransparent = yes }
+buttonType = { name = "DFY_prop_slot_3_open" position = { x = 256 y = 0 } quadTextureSprite = "GFX_DFY_prop_empty" buttonText = "" tooltip = "DFY_prop_slot_3_tt" clicksound = click_default }
+instantTextboxType = { name = "DFY_prop_slot_3_status" position = { x = 256 y = 171 } font = "hoi_16mbs" text = "[ROOT.DFYPropSlot3Status]" maxWidth = 112 maxHeight = 38 format = center }
+iconType = { name = "DFY_prop_slot_3_research" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_research_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_industry" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_industry_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_construction" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_construction_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_logistics" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_logistics_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_unity" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_unity_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_army" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_army_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_air" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_air_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_navy" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_navy_small" alwaystransparent = yes }
+iconType = { name = "DFY_prop_slot_3_industry_b" position = { x = 256 y = 0 } spriteType = "GFX_DFY_prop_industry_b_small" alwaystransparent = yes } }
+        containerWindowType = { name = "DFY_prop_preview_window" position = { x = -460 y = -380 } size = { width = 920 height = 760 } Orientation = CENTER moveable = yes
+            background = { name = "DFY_prop_backdrop" spriteType = "GFX_tiled_window" }
+            instantTextboxType = { name = "DFY_prop_header" position = { x = 20 y = 10 } font = "hoi_24header" text = "DFY_prop_preview_title" maxWidth = 870 maxHeight = 30 format = center }
+    iconType = { name = "DFY_prop_preview_research" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_research_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_industry" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_industry_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_construction" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_construction_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_logistics" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_logistics_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_unity" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_unity_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_army" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_army_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_air" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_air_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_navy" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_navy_large" alwaystransparent = yes }
+iconType = { name = "DFY_prop_preview_industry_b" position = { x = 20 y = 44 } spriteType = "GFX_DFY_prop_industry_b_large" alwaystransparent = yes }
+            instantTextboxType = { name = "DFY_prop_details" position = { x = 495 y = 80 } font = "hoi_18mbs" text = "[ROOT.DFYPropPreviewDetails]" maxWidth = 390 maxHeight = 470 }
+            buttonType = { name = "DFY_prop_next" position = { x = 545 y = 570 } quadTextureSprite = "GFX_event_option_entry" buttonFont = "hoi_18mbs" buttonText = "DFY_prop_next" clicksound = click_default }
+            buttonType = { name = "DFY_prop_style" position = { x = 545 y = 620 } quadTextureSprite = "GFX_event_option_entry" buttonFont = "hoi_18mbs" buttonText = "DFY_prop_style" clicksound = click_default }
+            buttonType = { name = "DFY_prop_close" position = { x = 545 y = 685 } quadTextureSprite = "GFX_event_option_entry" buttonFont = "hoi_18mbs" buttonText = "DFY_prop_close" clicksound = click_close }
+            buttonType = { name = "DFY_prop_x" position = { x = 888 y = 10 } quadTextureSprite = "GFX_closebutton" buttonText = "" clicksound = click_close }
+        }
+    }

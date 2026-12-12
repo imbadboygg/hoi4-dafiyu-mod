@@ -1,0 +1,30 @@
+DFY_sync_ai_development = {
+        if = {
+            limit = { is_ai = no has_country_flag = DFY_online }
+            if = {
+                limit = {
+                    OR = {
+                        has_country_flag = DFY_data_done
+                        has_country_flag = DFY_iteration_done
+                        has_country_flag = DFY_finalized
+                        has_idea = DFY_spirit_2
+                        has_idea = DFY_spirit_3_full
+                        has_idea = DFY_spirit_3_controlled
+                    }
+                }
+                if = { limit = { has_idea = DFY_compute_shortage } remove_ideas = DFY_compute_shortage }
+                if = { limit = { has_idea = DFY_compute_shortage_partial } remove_ideas = DFY_compute_shortage_partial }
+            }
+            else_if = {
+                limit = { has_country_flag = DFY_compute_done }
+                if = { limit = { has_idea = DFY_compute_shortage } remove_ideas = DFY_compute_shortage }
+                if = { limit = { NOT = { has_idea = DFY_compute_shortage_partial } } add_ideas = DFY_compute_shortage_partial }
+            }
+            else = {
+                if = { limit = { has_idea = DFY_compute_shortage_partial } remove_ideas = DFY_compute_shortage_partial }
+                if = { limit = { NOT = { has_idea = DFY_compute_shortage } } add_ideas = DFY_compute_shortage }
+            }
+            set_country_flag = DFY_ai_development_v1
+            set_country_flag = DFY_ai_development_v2
+        }
+    }

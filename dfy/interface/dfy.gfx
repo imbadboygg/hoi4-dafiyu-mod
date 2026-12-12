@@ -1,0 +1,75 @@
+# 大肥鱼 —— sprite 注册
+#
+# 命名约定：sprite 名一律 GFX_ 前缀 + 单词（不能有空格）。
+# 本文件不与任何原版文件重名，纯新增。
+
+spriteTypes = {
+
+	# ---------------- 领袖 / 顾问 / 将领 肖像（156 x 210）----------------
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_01"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_01.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_02"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_02.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_03"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_03.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_04"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_04.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_05"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_05.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_DFY_dafiyu_06"
+		texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_06.dds"
+	}
+
+	# ---------------- 国家精神 / 顾问 小图标（60 x 68）----------------
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_01"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_01.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_02"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_02.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_03"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_03.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_04"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_04.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_05"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_05.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_DFY_dafiyu_06"
+		texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_06.dds"
+	}
+
+	# ---------------- 决议图标（38 x 38）----------------
+	spriteType = {
+		name = "GFX_decision_DFY_selftest"
+		texturefile = "gfx/interface/decisions/dfy_decision.dds"
+	}
+
+	# ---------------- 领袖切换按钮图标（30 x 30）----------------
+	spriteType = {
+		name = "GFX_button_DFY_switch"
+		texturefile = "gfx/interface/buttons/dfy_switch_button_30.dds"
+	}
+	spriteType = {
+		name = "GFX_button_DFY_switch_small"
+		texturefile = "gfx/interface/buttons/dfy_switch_button_22.dds"
+	}
+}

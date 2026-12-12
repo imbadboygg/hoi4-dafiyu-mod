@@ -1,0 +1,57 @@
+DFY_category = {
+DFY_debug_start = {
+        icon = generic_research
+        visible = { is_ai = no is_debug = yes NOT = { has_country_flag = DFY_created } }
+        available = { is_ai = no is_debug = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_manual_only_tt hidden_effect = { DFY_start = yes } }
+        fire_only_once = yes
+days_re_enable = 0
+    }
+DFY_debug_advance = {
+        icon = generic_research
+        visible = { is_ai = no is_debug = yes has_country_flag = DFY_online NOT = { has_country_flag = DFY_final_started } }
+        available = { is_ai = no is_debug = yes custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes }
+        OR = { NOT = { has_country_flag = DFY_compute_started } has_country_flag = DFY_compute_done }
+        OR = { NOT = { has_country_flag = DFY_data_started } has_country_flag = DFY_data_done }
+        OR = { NOT = { has_country_flag = DFY_iteration_started } has_country_flag = DFY_iteration_done } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { if = { limit = { NOT = { has_country_flag = DFY_compute_done } }
+            set_country_flag = DFY_compute_started country_event = { id = DFY.2 } }
+        else_if = { limit = { NOT = { has_country_flag = DFY_data_done } }
+            set_country_flag = DFY_data_started country_event = { id = DFY.3 } }
+        else_if = { limit = { NOT = { has_country_flag = DFY_iteration_done } }
+            set_country_flag = DFY_iteration_started country_event = { id = DFY.4 } }
+        else = { set_country_flag = DFY_final_started country_event = { id = DFY.5 } } }
+        fire_only_once = no
+days_re_enable = 1
+    }
+DFY_debug_switch_check = {
+        icon = generic_research
+        visible = { is_ai = no is_debug = yes has_country_flag = DFY_online }
+        available = { is_ai = no is_debug = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { hidden_effect = { log = "DFY_DISPLAY_CHECK: actual=[ROOT.GetLeader], avatar=[?DFY_character.GetName]"
+if = { limit = { DFY_avatar_exists = yes } log = "DFY_DISPLAY_CHECK: avatar=YES" } else = { log = "DFY_DISPLAY_CHECK: avatar=NO" }
+if = { limit = { has_country_flag = DFY_display_mode_v1 } log = "DFY_DISPLAY_CHECK: display_mode=YES" } else = { log = "DFY_DISPLAY_CHECK: display_mode=NO" }
+if = { limit = { has_country_flag = DFY_display_active } log = "DFY_DISPLAY_CHECK: display_active=YES" } else = { log = "DFY_DISPLAY_CHECK: display_active=NO" }
+if = { limit = { DFY_leader_trait_active = yes } log = "DFY_DISPLAY_CHECK: leader_trait=YES" } else = { log = "DFY_DISPLAY_CHECK: leader_trait=NO" }
+if = { limit = { DFY_can_switch = yes } log = "DFY_DISPLAY_CHECK: switch_enabled=YES" } else = { log = "DFY_DISPLAY_CHECK: switch_enabled=NO" } } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_debug_advisor_funds = {
+        icon = generic_fundraising
+        visible = { is_ai = no is_debug = yes has_country_flag = DFY_online NOT = { has_country_flag = DFY_debug_advisor_funds_used } }
+        available = { is_ai = no is_debug = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { add_political_power = 1500 set_country_flag = DFY_debug_advisor_funds_used }
+        fire_only_once = yes
+days_re_enable = 0
+    }
+}

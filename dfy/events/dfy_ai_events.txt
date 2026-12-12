@@ -1,0 +1,43 @@
+add_namespace = DFY
+country_event = {
+        id = DFY.101
+        title = DFY.101.t
+        desc = DFY.101.d
+        is_triggered_only = yes
+        option = { name = DFY.101.a  }
+    }
+country_event = {
+        id = DFY.102
+        title = DFY.102.t
+        desc = DFY.102.d
+        is_triggered_only = yes
+        option = { name = DFY.102.a  }
+    }
+country_event = {
+        id = DFY.103
+        title = DFY.103.t
+        desc = DFY.103.d
+        is_triggered_only = yes
+        option = { name = DFY.103.a  }
+    }
+country_event = {
+        id = DFY.104
+        title = DFY.104.t
+        desc = DFY.104.d
+        is_triggered_only = yes
+        option = { name = DFY.104.a  }
+    }
+country_event = {
+        id = DFY.105
+        title = DFY.105.t
+        desc = DFY.105.d
+        is_triggered_only = yes
+        option = { name = DFY.105.a  }
+    }
+country_event = {
+        id = DFY.106
+        title = DFY.106.t
+        desc = DFY.106.d
+        is_triggered_only = yes
+        option = { name = DFY.106.a  }
+    }

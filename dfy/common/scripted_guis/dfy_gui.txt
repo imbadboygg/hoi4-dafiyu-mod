@@ -1,0 +1,19 @@
+scripted_gui = {
+        DFY_leader_switch = {
+            context_type = player_context window_name = "DFY_switch_container" parent_window_token = politics_tab
+            visible = { is_ai = no has_country_flag = DFY_online }
+            effects = { DFY_switch_button_click = { DFY_switch = yes } }
+            triggers = {
+                DFY_switch_button_click_enabled = { DFY_can_switch = yes }
+                DFY_nameplate_visible = { has_country_flag = DFY_display_active }
+                DFY_display_name_visible = { has_country_flag = DFY_display_active }
+DFY_portrait_01_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 1 } }
+DFY_portrait_02_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 2 } }
+DFY_portrait_03_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 3 } }
+DFY_portrait_04_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 4 } }
+DFY_portrait_05_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 5 } }
+DFY_portrait_06_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 6 } }
+DFY_portrait_07_visible = { has_country_flag = DFY_display_active check_variable = { DFY_skin = 7 } }
+            }
+        }
+    }

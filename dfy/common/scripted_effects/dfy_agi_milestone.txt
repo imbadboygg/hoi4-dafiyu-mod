@@ -1,0 +1,24 @@
+DFY_register_agi_breakthrough = {
+        if = {
+            limit = { is_ai = no has_country_flag = DFY_online DFY_trait_agi_stage = yes }
+            if = {
+                limit = { NOT = { has_global_flag = DFY_agi_world_first } }
+                set_global_flag = DFY_agi_world_first
+                set_country_flag = DFY_agi_first_country
+            }
+            if = {
+                limit = { has_country_flag = DFY_agi_first_country NOT = { has_idea = DFY_open_source_victory } }
+                add_ideas = DFY_open_source_victory
+            }
+        }
+    }
+    DFY_show_agi_super_event = {
+        if = { limit = { is_ai = no has_country_flag = DFY_agi_first_country }
+            set_country_flag = DFY_agi_super_visible
+        }
+    }
+    DFY_close_agi_super_event = {
+        clr_country_flag = DFY_agi_super_visible
+        remove_decision_on_cooldown = DFY_replay_agi_milestone
+        remove_decision_on_cooldown = DFY_debug_agi_super_preview
+    }

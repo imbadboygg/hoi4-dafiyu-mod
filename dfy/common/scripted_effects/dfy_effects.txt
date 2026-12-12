@@ -1,0 +1,396 @@
+DFY_refund_start = {
+        if = {
+            limit = { has_country_flag = DFY_paid_start }
+            add_political_power = 50
+            clr_country_flag = DFY_paid_start
+        }
+    }
+    # COUNTRY scope. Original ruler and generated avatar are stored as persistent variables.
+    DFY_capture_avatar = {
+        every_character = {
+            limit = { OR = { has_character_flag = DFY_avatar has_trait = DFY_agi_leader has_trait = DFY_agi_advisor } }
+            set_character_flag = DFY_avatar
+            PREV = { set_variable = { DFY_character = PREV } }
+        }
+    }
+    DFY_enable_display = {
+        set_country_flag = DFY_display_active
+    }
+    DFY_restore_original = {
+        if = {
+            limit = { DFY_original_exists = yes }
+            if = {
+        limit = { has_country_flag = DFY_ideology_conservatism }
+        var:DFY_original_leader = { promote_character = conservatism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_liberalism }
+        var:DFY_original_leader = { promote_character = liberalism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_socialism }
+        var:DFY_original_leader = { promote_character = socialism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_populism }
+        var:DFY_original_leader = { promote_character = populism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_marxism }
+        var:DFY_original_leader = { promote_character = marxism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_leninism }
+        var:DFY_original_leader = { promote_character = leninism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_stalinism }
+        var:DFY_original_leader = { promote_character = stalinism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_anti_revisionism }
+        var:DFY_original_leader = { promote_character = anti_revisionism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_anarchist_communism }
+        var:DFY_original_leader = { promote_character = anarchist_communism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_buddhist_socialism }
+        var:DFY_original_leader = { promote_character = buddhist_socialism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_nazism }
+        var:DFY_original_leader = { promote_character = nazism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_gen_nazism }
+        var:DFY_original_leader = { promote_character = gen_nazism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_fascism_ideology }
+        var:DFY_original_leader = { promote_character = fascism_ideology }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_falangism }
+        var:DFY_original_leader = { promote_character = falangism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_rexism }
+        var:DFY_original_leader = { promote_character = rexism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_emperor_fascism }
+        var:DFY_original_leader = { promote_character = emperor_fascism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_despotism }
+        var:DFY_original_leader = { promote_character = despotism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_oligarchism }
+        var:DFY_original_leader = { promote_character = oligarchism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_anarchism }
+        var:DFY_original_leader = { promote_character = anarchism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_moderatism }
+        var:DFY_original_leader = { promote_character = moderatism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_centrism }
+        var:DFY_original_leader = { promote_character = centrism }
+    }
+else_if = {
+        limit = { has_country_flag = DFY_ideology_japan_militarism_ideology }
+        var:DFY_original_leader = { promote_character = japan_militarism_ideology }
+    }
+        }
+    }
+    DFY_finish_start = {
+        log = "DFY_REF: avatar=[?DFY_character.GetName], original=[?DFY_original_leader.GetName]"
+        if = {
+            limit = { has_variable = DFY_character var:DFY_character = { has_character_flag = DFY_avatar } }
+            set_country_flag = DFY_display_mode_v1
+            DFY_enable_display = yes
+            set_country_flag = DFY_online
+            DFY_init_propaganda = yes
+            set_variable = { DFY_level = 1 }
+            set_variable = { DFY_skin = 1 }
+            add_ideas = DFY_spirit_1
+            DFY_sync_ai_development = yes
+            DFY_sync_trait_growth = yes
+            clr_country_flag = DFY_paid_start
+            clr_country_flag = DFY_start_refunded
+            country_event = { id = DFY.1 }
+            log = "DFY: online [ROOT.GetTag], original=[?DFY_original_leader.GetName], avatar=[?DFY_character.GetName]"
+        }
+        else = {
+            if = {
+                limit = { has_country_flag = DFY_paid_start }
+                DFY_refund_start = yes
+                set_country_flag = DFY_start_refunded
+            }
+            country_event = { id = DFY.90 }
+            log = "DFY ERROR: generated character reference could not be captured"
+        }
+    }
+    DFY_start = {
+        if = {
+            limit = { is_ai = no NOT = { has_country_flag = DFY_created } }
+            every_character = {
+                limit = { is_country_leader = yes }
+                PREV = { set_variable = { DFY_original_leader = PREV } }
+            }
+            generate_character = { token_base = DFY_dafiyu_display }
+            set_country_flag = DFY_created
+            DFY_capture_avatar = yes
+            DFY_finish_start = yes
+        }
+    }
+    DFY_recover_start = {
+        if = {
+            limit = {
+                is_ai = no
+                has_country_flag = DFY_created
+                NOT = { has_country_flag = DFY_online }
+                OR = { NOT = { has_country_flag = DFY_start_refunded } NOT = { has_political_power < 50 } }
+            }
+            if = {
+                limit = {
+                    NOT = {
+                        any_character = {
+                            OR = {
+                                has_character_flag = DFY_avatar
+                                has_trait = DFY_agi_leader
+                                has_trait = DFY_agi_advisor
+                            }
+                        }
+                    }
+                }
+                generate_character = { token_base = DFY_dafiyu_display }
+            }
+            DFY_capture_avatar = yes
+            if = {
+                limit = { has_variable = DFY_character var:DFY_character = { has_character_flag = DFY_avatar } }
+                if = {
+                    limit = { has_country_flag = DFY_start_refunded }
+                    add_political_power = -50
+                    clr_country_flag = DFY_start_refunded
+                    set_country_flag = DFY_paid_start
+                }
+                DFY_finish_start = yes
+            }
+            else = {
+                log = "DFY ERROR: startup recovery could not capture the avatar"
+            }
+        }
+    }
+    DFY_switch = {
+        if = {
+            limit = { is_ai = no DFY_avatar_exists = yes }
+            if = {
+                limit = { NOT = { has_country_flag = DFY_display_mode_v1 } }
+                DFY_migrate_display_mode = yes
+            }
+            else = {
+                if = { limit = { has_country_flag = DFY_display_active } clr_country_flag = DFY_display_active }
+                else = { DFY_enable_display = yes }
+            }
+        }
+    }
+    DFY_add_general = {
+        if = {
+            limit = { DFY_avatar_exists = yes NOT = { has_country_flag = DFY_general_unlocked } }
+            add_corps_commander_role = {
+                character = var:DFY_character
+                skill = 5 attack_skill = 4 defense_skill = 4 planning_skill = 4 logistics_skill = 3
+                traits = { organizer trickster }
+            }
+            set_country_flag = DFY_general_unlocked
+        }
+    }
+    DFY_add_scientist = {
+        if = {
+            limit = { DFY_avatar_exists = yes has_dlc = "Gotterdammerung" NOT = { has_country_flag = DFY_scientist_unlocked } }
+            add_scientist_role = {
+                character = var:DFY_character
+                scientist = {
+                    desc = DFY_scientist_desc
+                    traits = { scientist_trait_bright scientist_trait_fast_learner }
+                    skills = { specialization_land = 3 }
+                }
+            }
+            set_country_flag = DFY_scientist_unlocked
+        }
+    }
+    DFY_change_skin_01 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 1 }
+        }
+    }
+
+    DFY_change_skin_02 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_02 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_02 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 2 }
+        }
+    }
+
+    DFY_change_skin_03 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_03 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_03 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 3 }
+        }
+    }
+
+    DFY_change_skin_04 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_04 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_04 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 4 }
+        }
+    }
+
+    DFY_change_skin_05 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_05 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_05 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 5 }
+        }
+    }
+
+    DFY_change_skin_06 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_06 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_06 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            set_variable = { DFY_skin = 6 }
+        }
+    }
+
+    DFY_change_skin_07 = {
+        if = {
+            limit = { DFY_avatar_exists = yes }
+            set_portraits = {
+                character = var:DFY_character
+                civilian = { large = GFX_portrait_DFY_dafiyu_07 small = GFX_idea_DFY_dafiyu_07 }
+                army = { large = GFX_portrait_DFY_dafiyu_07 small = GFX_idea_DFY_dafiyu_07 }
+            }
+            set_variable = { DFY_skin = 7 }
+        }
+    }
+    DFY_upgrade_2 = {
+        if = {
+            limit = { has_idea = DFY_spirit_1 }
+            swap_ideas = { remove_idea = DFY_spirit_1 add_idea = DFY_spirit_2 }
+            DFY_sync_ai_development = yes
+            set_variable = { DFY_level = 2 }
+        }
+    }
+    DFY_finish_full = {
+        if = {
+            limit = { has_idea = DFY_spirit_2 NOT = { has_country_flag = DFY_finalized } }
+            swap_ideas = { remove_idea = DFY_spirit_2 add_idea = DFY_spirit_3_full }
+            set_country_flag = DFY_finalized
+            set_country_flag = DFY_full_contract
+            set_variable = { DFY_level = 3 }
+            DFY_sync_trait_growth = yes
+            DFY_register_agi_breakthrough = yes
+            DFY_show_epilogue_full = yes
+        }
+    }
+    DFY_finish_controlled = {
+        if = {
+            limit = { has_idea = DFY_spirit_2 NOT = { has_country_flag = DFY_finalized } }
+            swap_ideas = { remove_idea = DFY_spirit_2 add_idea = DFY_spirit_3_controlled }
+            set_country_flag = DFY_finalized
+            set_country_flag = DFY_controlled_contract
+            set_variable = { DFY_level = 3 }
+            DFY_sync_trait_growth = yes
+            DFY_register_agi_breakthrough = yes
+            DFY_show_epilogue_controlled = yes
+        }
+    }
+
+
+
+    DFY_migrate_display_mode = {
+        if = {
+            limit = { is_ai = no DFY_avatar_exists = yes NOT = { has_country_flag = DFY_display_mode_v1 } }
+            # Restoring the old ruler is deliberately confined to this legacy branch.
+            if = {
+                limit = { var:DFY_character = { is_country_leader = yes } DFY_original_exists = yes DFY_switch_government_ok = yes }
+                DFY_restore_original = yes
+            }
+            if = {
+                limit = { var:DFY_character = { is_country_leader = no } }
+                var:DFY_character = {
+if = { limit = { has_ideology = conservatism } remove_country_leader_role = { ideology = conservatism } }
+if = { limit = { has_ideology = liberalism } remove_country_leader_role = { ideology = liberalism } }
+if = { limit = { has_ideology = socialism } remove_country_leader_role = { ideology = socialism } }
+if = { limit = { has_ideology = populism } remove_country_leader_role = { ideology = populism } }
+if = { limit = { has_ideology = marxism } remove_country_leader_role = { ideology = marxism } }
+if = { limit = { has_ideology = leninism } remove_country_leader_role = { ideology = leninism } }
+if = { limit = { has_ideology = stalinism } remove_country_leader_role = { ideology = stalinism } }
+if = { limit = { has_ideology = anti_revisionism } remove_country_leader_role = { ideology = anti_revisionism } }
+if = { limit = { has_ideology = anarchist_communism } remove_country_leader_role = { ideology = anarchist_communism } }
+if = { limit = { has_ideology = buddhist_socialism } remove_country_leader_role = { ideology = buddhist_socialism } }
+if = { limit = { has_ideology = nazism } remove_country_leader_role = { ideology = nazism } }
+if = { limit = { has_ideology = gen_nazism } remove_country_leader_role = { ideology = gen_nazism } }
+if = { limit = { has_ideology = fascism_ideology } remove_country_leader_role = { ideology = fascism_ideology } }
+if = { limit = { has_ideology = falangism } remove_country_leader_role = { ideology = falangism } }
+if = { limit = { has_ideology = rexism } remove_country_leader_role = { ideology = rexism } }
+if = { limit = { has_ideology = emperor_fascism } remove_country_leader_role = { ideology = emperor_fascism } }
+if = { limit = { has_ideology = despotism } remove_country_leader_role = { ideology = despotism } }
+if = { limit = { has_ideology = oligarchism } remove_country_leader_role = { ideology = oligarchism } }
+if = { limit = { has_ideology = anarchism } remove_country_leader_role = { ideology = anarchism } }
+if = { limit = { has_ideology = moderatism } remove_country_leader_role = { ideology = moderatism } }
+if = { limit = { has_ideology = centrism } remove_country_leader_role = { ideology = centrism } }
+if = { limit = { has_ideology = japan_militarism_ideology } remove_country_leader_role = { ideology = japan_militarism_ideology } }
+                }
+                clr_country_flag = DFY_switch_cooldown
+                set_country_flag = DFY_display_mode_v1
+                DFY_enable_display = yes
+                DFY_sync_trait_growth = yes
+                log = "DFY_DISPLAY: legacy migration complete, ruler=[ROOT.GetLeader]"
+            }
+            else = {
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_display_migration_notified } }
+                    set_country_flag = DFY_display_migration_notified
+                    country_event = { id = DFY.92 }
+                }
+                log = "DFY_DISPLAY: legacy migration blocked; original ruler could not be restored safely"
+            }
+        }
+    }

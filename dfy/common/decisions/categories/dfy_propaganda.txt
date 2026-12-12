@@ -1,0 +1,1 @@
+DFY_propaganda_category = { icon = GFX_decision_category_DFY_project priority = 16 scripted_gui = DFY_propaganda_slots visible = { is_ai = no has_country_flag = DFY_online } }

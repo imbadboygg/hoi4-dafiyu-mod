@@ -1,0 +1,94 @@
+add_namespace = DFY
+country_event = {
+        id = DFY.1
+        title = DFY.1.t
+        desc = DFY.1.d
+        is_triggered_only = yes
+        option = { name = DFY.1.a DFY_sync_ai_roster = yes } 
+    }
+country_event = {
+        id = DFY.2
+        title = DFY.2.t
+        desc = DFY.2.d
+        is_triggered_only = yes
+        option = { name = DFY.2.a set_country_flag = DFY_compute_done DFY_show_growth_compute = yes DFY_sync_ai_development = yes DFY_sync_ai_roster = yes }
+    }
+country_event = {
+        id = DFY.3
+        title = DFY.3.t
+        desc = DFY.3.d
+        is_triggered_only = yes
+        option = { name = DFY.3.a set_country_flag = DFY_data_done DFY_show_growth_data = yes DFY_sync_ai_development = yes DFY_sync_ai_roster = yes }
+    }
+country_event = {
+        id = DFY.4
+        title = DFY.4.t
+        desc = DFY.4.d
+        is_triggered_only = yes
+        option = { name = DFY.4.a set_country_flag = DFY_iteration_done DFY_sync_trait_growth = yes DFY_show_growth_iteration = yes DFY_upgrade_2 = yes DFY_sync_ai_roster = yes }
+    }
+country_event = {
+        id = DFY.5
+        title = DFY.5.t
+        desc = DFY.5.d
+        is_triggered_only = yes
+        option = { name = DFY.5.a DFY_finish_full = yes } option = { name = DFY.5.b DFY_finish_controlled = yes }
+    }
+country_event = {
+        id = DFY.90
+        title = DFY.90.t
+        desc = DFY.90.d
+        is_triggered_only = yes
+        option = { name = DFY.90.a  }
+    }
+country_event = {
+        id = DFY.91
+        title = DFY.91.t
+        desc = DFY.91.d
+        is_triggered_only = yes
+        option = { name = DFY.91.a  }
+    }
+country_event = {
+        id = DFY.6
+        title = DFY.6.t
+        desc = { text = DFY.6.current_01 trigger = { check_variable = { DFY_skin = 1 } } }
+desc = { text = DFY.6.current_02 trigger = { check_variable = { DFY_skin = 2 } } }
+desc = { text = DFY.6.current_03 trigger = { check_variable = { DFY_skin = 3 } } }
+desc = { text = DFY.6.current_04 trigger = { check_variable = { DFY_skin = 4 } } }
+desc = { text = DFY.6.current_05 trigger = { check_variable = { DFY_skin = 5 } } }
+desc = { text = DFY.6.current_06 trigger = { check_variable = { DFY_skin = 6 } } }
+desc = { text = DFY.6.current_07 trigger = { check_variable = { DFY_skin = 7 } } }
+        is_triggered_only = yes
+        option = { name = DFY.6.outfit_01 DFY_change_skin_01 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.6.outfit_02 DFY_change_skin_02 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.6.outfit_03 DFY_change_skin_03 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.6.page country_event = { id = DFY.7 } }
+    }
+country_event = {
+        id = DFY.7
+        title = DFY.7.t
+        desc = { text = DFY.7.current_01 trigger = { check_variable = { DFY_skin = 1 } } }
+desc = { text = DFY.7.current_02 trigger = { check_variable = { DFY_skin = 2 } } }
+desc = { text = DFY.7.current_03 trigger = { check_variable = { DFY_skin = 3 } } }
+desc = { text = DFY.7.current_04 trigger = { check_variable = { DFY_skin = 4 } } }
+desc = { text = DFY.7.current_05 trigger = { check_variable = { DFY_skin = 5 } } }
+desc = { text = DFY.7.current_06 trigger = { check_variable = { DFY_skin = 6 } } }
+desc = { text = DFY.7.current_07 trigger = { check_variable = { DFY_skin = 7 } } }
+        is_triggered_only = yes
+        option = { name = DFY.7.outfit_04 DFY_change_skin_04 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.7.outfit_05 DFY_change_skin_05 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.7.previous country_event = { id = DFY.6 } } option = { name = DFY.7.page country_event = { id = DFY.8 } }
+    }
+country_event = {
+        id = DFY.8
+        title = DFY.8.t
+        desc = { text = DFY.8.current_01 trigger = { check_variable = { DFY_skin = 1 } } }
+desc = { text = DFY.8.current_02 trigger = { check_variable = { DFY_skin = 2 } } }
+desc = { text = DFY.8.current_03 trigger = { check_variable = { DFY_skin = 3 } } }
+desc = { text = DFY.8.current_04 trigger = { check_variable = { DFY_skin = 4 } } }
+desc = { text = DFY.8.current_05 trigger = { check_variable = { DFY_skin = 5 } } }
+desc = { text = DFY.8.current_06 trigger = { check_variable = { DFY_skin = 6 } } }
+desc = { text = DFY.8.current_07 trigger = { check_variable = { DFY_skin = 7 } } }
+        is_triggered_only = yes
+        option = { name = DFY.8.outfit_06 DFY_change_skin_06 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.8.outfit_07 DFY_change_skin_07 = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_outfit } } option = { name = DFY.8.previous country_event = { id = DFY.7 } }
+    }
+
+country_event = {
+    id = DFY.92 title = DFY.92.t desc = DFY.92.d is_triggered_only = yes
+    option = { name = DFY.92.a }
+}

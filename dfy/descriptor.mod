@@ -1,0 +1,9 @@
+name="大肥鱼也要玩钢4"
+version="1.2.0"
+tags={
+	"Gameplay"
+	"Characters"
+}
+picture="thumbnail.png"
+supported_version="1.20.*"
+remote_file_id="3822858756"

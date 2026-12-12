@@ -1,0 +1,8 @@
+spriteTypes = {
+spriteType = { name = "GFX_DFY_mio_qwen" texturefile = "gfx/interface/ideas/idea_DFY_ai_qwen_military.dds" }
+spriteType = { name = "GFX_DFY_mio_glm" texturefile = "gfx/interface/ideas/idea_DFY_ai_glm_military.dds" }
+spriteType = { name = "GFX_DFY_mio_kimi" texturefile = "gfx/interface/ideas/idea_DFY_ai_kimi_military.dds" }
+spriteType = { name = "GFX_DFY_mio_gpt" texturefile = "gfx/interface/ideas/idea_DFY_ai_gpt_military.dds" }
+spriteType = { name = "GFX_DFY_mio_claude" texturefile = "gfx/interface/ideas/idea_DFY_ai_claude_military.dds" }
+spriteType = { name = "GFX_DFY_mio_doubao" texturefile = "gfx/interface/ideas/idea_DFY_ai_doubao_military.dds" }
+}

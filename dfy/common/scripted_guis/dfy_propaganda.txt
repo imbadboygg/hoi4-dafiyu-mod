@@ -1,0 +1,56 @@
+scripted_gui = {
+        DFY_propaganda_slots = { context_type = decision_category window_name = "DFY_prop_slots_window"
+            effects = { DFY_prop_slot_1_open_click = { set_variable = { DFY_prop_preview = DFY_prop_slot_1 } set_country_flag = DFY_prop_preview_visible }
+DFY_prop_slot_2_open_click = { set_variable = { DFY_prop_preview = DFY_prop_slot_2 } set_country_flag = DFY_prop_preview_visible }
+DFY_prop_slot_3_open_click = { set_variable = { DFY_prop_preview = DFY_prop_slot_3 } set_country_flag = DFY_prop_preview_visible } }
+            triggers = { DFY_prop_slot_1_open_click_enabled = { has_country_flag = DFY_prop_slot_1_busy }
+DFY_prop_slot_1_research_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 1 } }
+DFY_prop_slot_1_industry_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 2 } NOT = { has_country_flag = DFY_prop_industry_B } }
+DFY_prop_slot_1_construction_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 3 } }
+DFY_prop_slot_1_logistics_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 4 } }
+DFY_prop_slot_1_unity_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 5 } }
+DFY_prop_slot_1_army_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 6 } }
+DFY_prop_slot_1_air_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 7 } }
+DFY_prop_slot_1_navy_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 8 } }
+DFY_prop_slot_1_industry_b_visible = { has_country_flag = DFY_prop_slot_1_busy check_variable = { DFY_prop_slot_1 = 2 } has_country_flag = DFY_prop_industry_B }
+DFY_prop_slot_2_open_click_enabled = { has_country_flag = DFY_prop_slot_2_busy }
+DFY_prop_slot_2_research_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 1 } }
+DFY_prop_slot_2_industry_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 2 } NOT = { has_country_flag = DFY_prop_industry_B } }
+DFY_prop_slot_2_construction_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 3 } }
+DFY_prop_slot_2_logistics_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 4 } }
+DFY_prop_slot_2_unity_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 5 } }
+DFY_prop_slot_2_army_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 6 } }
+DFY_prop_slot_2_air_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 7 } }
+DFY_prop_slot_2_navy_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 8 } }
+DFY_prop_slot_2_industry_b_visible = { has_country_flag = DFY_prop_slot_2_busy check_variable = { DFY_prop_slot_2 = 2 } has_country_flag = DFY_prop_industry_B }
+DFY_prop_slot_3_open_click_enabled = { has_country_flag = DFY_prop_slot_3_busy }
+DFY_prop_slot_3_research_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 1 } }
+DFY_prop_slot_3_industry_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 2 } NOT = { has_country_flag = DFY_prop_industry_B } }
+DFY_prop_slot_3_construction_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 3 } }
+DFY_prop_slot_3_logistics_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 4 } }
+DFY_prop_slot_3_unity_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 5 } }
+DFY_prop_slot_3_army_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 6 } }
+DFY_prop_slot_3_air_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 7 } }
+DFY_prop_slot_3_navy_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 8 } }
+DFY_prop_slot_3_industry_b_visible = { has_country_flag = DFY_prop_slot_3_busy check_variable = { DFY_prop_slot_3 = 2 } has_country_flag = DFY_prop_industry_B } }
+        }
+        DFY_propaganda_preview = { context_type = player_context window_name = "DFY_prop_preview_window"
+            visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_preview_visible }
+            effects = {
+                DFY_prop_next_click = { DFY_prop_next_poster = yes }
+                DFY_prop_close_click = { DFY_prop_close_gallery = yes }
+                DFY_prop_x_click = { DFY_prop_close_gallery = yes }
+                DFY_prop_style_click = { DFY_prop_toggle_industry_art = yes }
+            }
+            triggers = { DFY_prop_preview_research_visible = { check_variable = { DFY_prop_preview = 1 } }
+DFY_prop_preview_industry_visible = { check_variable = { DFY_prop_preview = 2 } NOT = { has_country_flag = DFY_prop_industry_B } }
+DFY_prop_preview_construction_visible = { check_variable = { DFY_prop_preview = 3 } }
+DFY_prop_preview_logistics_visible = { check_variable = { DFY_prop_preview = 4 } }
+DFY_prop_preview_unity_visible = { check_variable = { DFY_prop_preview = 5 } }
+DFY_prop_preview_army_visible = { check_variable = { DFY_prop_preview = 6 } }
+DFY_prop_preview_air_visible = { check_variable = { DFY_prop_preview = 7 } }
+DFY_prop_preview_navy_visible = { check_variable = { DFY_prop_preview = 8 } }
+DFY_prop_preview_industry_b_visible = { check_variable = { DFY_prop_preview = 2 } has_country_flag = DFY_prop_industry_B }
+DFY_prop_style_visible = { check_variable = { DFY_prop_preview = 2 } } }
+        }
+    }

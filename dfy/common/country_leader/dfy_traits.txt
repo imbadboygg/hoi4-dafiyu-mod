@@ -1,0 +1,8 @@
+leader_traits = {
+        DFY_agi_leader = { random = no }
+        DFY_agi_advisor = { random = no research_speed_factor = 0.10 political_power_gain = 0.10 }
+    
+DFY_ai_leader_initial = { random = no }
+DFY_ai_leader_iterated = { random = no }
+DFY_ai_leader_agi = { random = no }
+}

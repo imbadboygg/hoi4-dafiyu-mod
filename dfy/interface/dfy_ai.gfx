@@ -1,0 +1,14 @@
+spriteTypes = {
+spriteType = { name = "GFX_portrait_DFY_ai_doubao" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_doubao.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_doubao" texturefile = "gfx/interface/ideas/idea_DFY_ai_doubao.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_qwen" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_qwen.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_qwen" texturefile = "gfx/interface/ideas/idea_DFY_ai_qwen.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_glm" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_glm.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_glm" texturefile = "gfx/interface/ideas/idea_DFY_ai_glm.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_kimi" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_kimi.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_kimi" texturefile = "gfx/interface/ideas/idea_DFY_ai_kimi.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_gpt" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_gpt.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_gpt" texturefile = "gfx/interface/ideas/idea_DFY_ai_gpt.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_claude" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_claude.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_claude" texturefile = "gfx/interface/ideas/idea_DFY_ai_claude.dds" }
+}

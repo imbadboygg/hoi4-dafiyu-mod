@@ -1,0 +1,120 @@
+DFY_category = {
+DFY_start_plan = {
+        icon = DFY_terminal
+        visible = { is_ai = no NOT = { has_country_flag = DFY_created } }
+        available = { is_ai = no NOT = { has_country_flag = DFY_created } }
+        cost = 50
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_start_tt hidden_effect = { set_country_flag = DFY_paid_start DFY_start = yes } }
+        fire_only_once = yes
+days_re_enable = 0
+    }
+DFY_unlock_general = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online NOT = { has_country_flag = DFY_general_unlocked } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } }
+        cost = 75
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_add_general = yes }
+        fire_only_once = yes
+days_re_enable = 0
+    }
+DFY_unlock_scientist = {
+        icon = generic_research
+        visible = { is_ai = no has_country_flag = DFY_online has_dlc = "Gotterdammerung" NOT = { has_country_flag = DFY_scientist_unlocked } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } has_dlc = "Gotterdammerung" }
+        cost = 100
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_add_scientist = yes }
+        fire_only_once = yes
+days_re_enable = 0
+    }
+DFY_switch_leader = {
+        icon = DFY_appearance
+        visible = { is_ai = no has_country_flag = DFY_online }
+        available = { is_ai = no DFY_can_switch = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_switch = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_choose_outfit = {
+        icon = DFY_appearance
+        visible = { is_ai = no has_country_flag = DFY_online }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { country_event = { id = DFY.6 } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_expand_compute = {
+        icon = generic_electricity
+        visible = { is_ai = no has_country_flag = DFY_online  NOT = { has_country_flag = DFY_compute_started } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } num_of_factories > 4 }
+        cost = 75
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_project_tt hidden_effect = { set_country_flag = DFY_compute_started } }
+        fire_only_once = yes days_remove = 90 remove_effect = { country_event = { id = DFY.2 } }
+    }
+DFY_integrate_data = {
+        icon = generic_intelligence_operation
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done has_intelligence_agency = yes NOT = { has_country_flag = DFY_data_started } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes }  }
+        cost = 50
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_project_tt hidden_effect = { set_country_flag = DFY_data_started } }
+        fire_only_once = yes days_remove = 120 remove_effect = { country_event = { id = DFY.3 } }
+    }
+DFY_integrate_manual = {
+        icon = generic_intelligence_operation
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done NOT = { has_intelligence_agency = yes } NOT = { has_country_flag = DFY_data_started } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes }  }
+        cost = 100
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_project_tt hidden_effect = { set_country_flag = DFY_data_started } }
+        fire_only_once = yes days_remove = 120 remove_effect = { country_event = { id = DFY.3 } }
+    }
+DFY_iterate_protocol = {
+        icon = DFY_terminal
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done NOT = { has_country_flag = DFY_iteration_started } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes }  }
+        cost = 75
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_project_tt hidden_effect = { set_country_flag = DFY_iteration_started } }
+        fire_only_once = yes days_remove = 90 remove_effect = { country_event = { id = DFY.4 } }
+    }
+DFY_singularity = {
+        icon = DFY_terminal
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_final_started } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes }  }
+        cost = 100
+        ai_will_do = { factor = 0 }
+        complete_effect = { custom_effect_tooltip = DFY_project_tt hidden_effect = { set_country_flag = DFY_final_started } }
+        fire_only_once = yes days_remove = 90 remove_effect = { country_event = { id = DFY.5 } }
+    }
+DFY_recover_reference = {
+        icon = DFY_terminal
+        visible = { is_ai = no has_country_flag = DFY_created NOT = { has_country_flag = DFY_online } }
+        available = { is_ai = no OR = { NOT = { has_country_flag = DFY_start_refunded } NOT = { has_political_power < 50 } } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_recover_start = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+
+
+    DFY_upgrade_display_mode = {
+        icon = generic_research
+        visible = { is_ai = no has_country_flag = DFY_online NOT = { has_country_flag = DFY_display_mode_v1 } }
+        available = { is_ai = no DFY_avatar_exists = yes }
+        cost = 0 ai_will_do = { factor = 0 }
+        complete_effect = { DFY_migrate_display_mode = yes }
+        fire_only_once = no days_re_enable = 0
+    }
+}

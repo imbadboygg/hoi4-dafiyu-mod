@@ -1,0 +1,13 @@
+ideas = { country = {
+        DFY_open_source_victory = {
+            picture = DFY_open_source_victory
+            allowed = { always = yes }
+            removal_cost = -1
+            modifier = {
+                research_speed_factor = 0.10
+                industrial_capacity_factory = 0.10
+                production_factory_max_efficiency_factor = 0.05
+                production_speed_buildings_factor = 0.05
+            }
+        }
+    } }

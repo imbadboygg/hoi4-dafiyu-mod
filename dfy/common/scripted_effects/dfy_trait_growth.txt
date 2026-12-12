@@ -1,0 +1,15 @@
+DFY_apply_trait_growth = {
+        if = { limit = { is_ai = no has_country_flag = DFY_online }
+    if = { limit = { has_country_leader_with_trait = DFY_ai_leader_initial } remove_country_leader_trait = DFY_ai_leader_initial }
+if = { limit = { has_country_leader_with_trait = DFY_ai_leader_iterated } remove_country_leader_trait = DFY_ai_leader_iterated }
+if = { limit = { has_country_leader_with_trait = DFY_ai_leader_agi } remove_country_leader_trait = DFY_ai_leader_agi }
+if = { limit = { DFY_trait_agi_stage = yes } if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_initial } } remove_dynamic_modifier = { modifier = DFY_ai_trait_initial } } if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } remove_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } if = { limit = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } } add_dynamic_modifier = { modifier = DFY_ai_trait_agi } } }
+else_if = { limit = { DFY_trait_agi_stage = no DFY_trait_iteration_stage = yes } if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_initial } } remove_dynamic_modifier = { modifier = DFY_ai_trait_initial } } if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } remove_dynamic_modifier = { modifier = DFY_ai_trait_agi } } if = { limit = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } } add_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } }
+else = {  if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } remove_dynamic_modifier = { modifier = DFY_ai_trait_iterated } } if = { limit = { has_dynamic_modifier = { modifier = DFY_ai_trait_agi } } remove_dynamic_modifier = { modifier = DFY_ai_trait_agi } } if = { limit = { NOT = { has_dynamic_modifier = { modifier = DFY_ai_trait_initial } } } add_dynamic_modifier = { modifier = DFY_ai_trait_initial } } }
+        }
+    }
+    DFY_sync_trait_growth = {
+        if = { limit = { is_ai = no has_country_flag = DFY_online }
+            DFY_apply_trait_growth = yes
+        }
+    }

@@ -1,0 +1,5 @@
+DFY_category = {
+        icon = GFX_decision_category_DFY_project
+        visible = { is_ai = no }
+        priority = 15
+    }

@@ -1,0 +1,13 @@
+DFY_category = {
+DFY_choose_ai_portraits = {
+        icon = DFY_appearance
+        visible = { is_ai = no has_country_flag = DFY_online }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { country_event = { id = DFY.301 } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

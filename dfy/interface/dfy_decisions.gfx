@@ -1,0 +1,5 @@
+spriteTypes = {
+        spriteType = { name = "GFX_decision_DFY_terminal" texturefile = "gfx/interface/decisions/dfy_terminal.dds" }
+        spriteType = { name = "GFX_decision_DFY_appearance" texturefile = "gfx/interface/decisions/dfy_appearance.dds" }
+        spriteType = { name = "GFX_decision_category_DFY_project" texturefile = "gfx/interface/decisions/dfy_category_project.dds" }
+    }

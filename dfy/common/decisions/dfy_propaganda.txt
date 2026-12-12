@@ -1,0 +1,101 @@
+DFY_propaganda_category = {
+DFY_prop_browse = {
+        icon = DFY_appearance
+        visible = { is_ai = no has_country_flag = DFY_online }
+        available = { is_ai = no has_country_flag = DFY_online }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_prop_open_gallery = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_research = {
+        icon = generic_research
+        visible = { is_ai = no has_country_flag = DFY_online  }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_research_ready_tt DFY_prop_ready_research = yes } }
+        cost = DFY_prop_cost_research
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_research = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_industry = {
+        icon = generic_industry
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_industry_ready_tt DFY_prop_ready_industry = yes } }
+        cost = DFY_prop_cost_industry
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_industry = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_construction = {
+        icon = generic_industry
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_construction_ready_tt DFY_prop_ready_construction = yes } }
+        cost = DFY_prop_cost_construction
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_construction = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_logistics = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_logistics_ready_tt DFY_prop_ready_logistics = yes } }
+        cost = DFY_prop_cost_logistics
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_logistics = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_unity = {
+        icon = generic_fundraising
+        visible = { is_ai = no has_country_flag = DFY_online  }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_unity_ready_tt DFY_prop_ready_unity = yes } }
+        cost = DFY_prop_cost_unity
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_unity = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_army = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_army_ready_tt DFY_prop_ready_army = yes } }
+        cost = DFY_prop_cost_army
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_army = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_air = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_air_ready_tt DFY_prop_ready_air = yes } }
+        cost = DFY_prop_cost_air
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_air = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_campaign_navy = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_prop_navy_ready_tt DFY_prop_ready_navy = yes } }
+        cost = DFY_prop_cost_navy
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_begin_prop_navy = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

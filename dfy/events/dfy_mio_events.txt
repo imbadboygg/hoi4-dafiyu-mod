@@ -1,0 +1,15 @@
+add_namespace = DFY_MIO
+country_event = {
+        id = DFY_MIO.1
+        title = DFY_MIO.1.t
+        desc = DFY_MIO.1.d
+        is_triggered_only = yes
+        option = { name = DFY_MIO.1.a  }
+    }
+country_event = {
+        id = DFY_MIO.2
+        title = DFY_MIO.2.t
+        desc = DFY_MIO.2.d
+        is_triggered_only = yes
+        option = { name = DFY_MIO.2.a  }
+    }

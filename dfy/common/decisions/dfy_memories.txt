@@ -1,0 +1,13 @@
+DFY_category = {
+DFY_read_memories = {
+        icon = generic_intelligence_operation
+        visible = { is_ai = no has_country_flag = DFY_online OR = { AND = { has_country_flag = DFY_compute_done NOT = { has_country_flag = DFY_growth_compute_seen } } AND = { has_country_flag = DFY_data_done NOT = { has_country_flag = DFY_growth_data_seen } } AND = { has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_growth_iteration_seen } } AND = { has_country_flag = DFY_finalized has_country_flag = DFY_full_contract NOT = { has_country_flag = DFY_epilogue_seen } } AND = { has_country_flag = DFY_finalized has_country_flag = DFY_controlled_contract NOT = { has_country_flag = DFY_epilogue_seen } } } }
+        available = { is_ai = no has_country_flag = DFY_online }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_read_missing_memory = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

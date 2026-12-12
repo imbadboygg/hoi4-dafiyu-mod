@@ -1,0 +1,63 @@
+defined_text = {
+        name = DFYGetCurrentLeader text = { localization_key = DFY_actual_ruler_name }
+    }
+    defined_text = {
+        name = DFYGetDisplayName
+        text = { trigger = { has_country_flag = DFY_display_active } localization_key = DFY_dafiyu }
+        text = { localization_key = DFY_actual_ruler_name }
+    }
+    defined_text = {
+        name = DFYGetSwitchStatus text = { trigger = { DFY_can_switch = yes } localization_key = DFY_switch_status_ready }
+        text = { localization_key = DFY_switch_status_blocked }
+    }
+
+
+defined_text = { name = DFYGetDevelopmentPhase
+text = { trigger = { has_country_flag = DFY_full_contract } localization_key = DFY_phase_full }
+text = { trigger = { has_country_flag = DFY_controlled_contract } localization_key = DFY_phase_controlled }
+text = { trigger = { has_country_flag = DFY_finalized } localization_key = DFY_phase_finalized }
+text = { trigger = { has_country_flag = DFY_final_started } localization_key = DFY_phase_final_running }
+text = { trigger = { has_country_flag = DFY_iteration_done } localization_key = DFY_phase_iteration_done }
+text = { trigger = { has_country_flag = DFY_iteration_started } localization_key = DFY_phase_iteration_running }
+text = { trigger = { has_country_flag = DFY_data_done } localization_key = DFY_phase_data_done }
+text = { trigger = { has_country_flag = DFY_data_started } localization_key = DFY_phase_data_running }
+text = { trigger = { has_country_flag = DFY_compute_done } localization_key = DFY_phase_compute_done }
+text = { trigger = { has_country_flag = DFY_compute_started } localization_key = DFY_phase_compute_running }
+text = { trigger = { has_country_flag = DFY_online } localization_key = DFY_phase_online }
+text = { localization_key = DFY_phase_offline }
+}
+
+
+
+
+
+defined_text = { name = DFYGetTraitName
+text = { trigger = { NOT = { has_country_flag = DFY_online } } localization_key = DFY_trait_name_offline }
+text = { trigger = { DFY_trait_agi_stage = yes } localization_key = DFY_trait_name_agi }
+text = { trigger = { DFY_trait_agi_stage = no DFY_trait_iteration_stage = yes } localization_key = DFY_trait_name_iteration }
+text = {  localization_key = DFY_trait_name_initial }
+}
+
+defined_text = { name = DFYGetTraitStats
+text = { trigger = { DFY_trait_agi_stage = yes } localization_key = DFY_trait_stats_agi }
+text = { trigger = { DFY_trait_agi_stage = no DFY_trait_iteration_stage = yes } localization_key = DFY_trait_stats_iteration }
+text = {  localization_key = DFY_trait_stats_initial }
+}
+
+defined_text = { name = DFYGetPortraitTraitStatus
+        text = { trigger = { DFY_trait_growth_mismatch = yes } localization_key = DFY_trait_growth_pending }
+        text = { trigger = { DFY_leader_trait_active = yes } localization_key = DFY_portrait_trait_active }
+        text = { localization_key = DFY_portrait_trait_inactive }
+    }
+
+defined_text = {
+        name = DFYGetAGISuperReward
+        text = { trigger = { has_idea = DFY_open_source_victory } localization_key = DFY_agi_super_reward }
+        text = { localization_key = DFY_agi_super_preview }
+    }
+
+defined_text = { name = DFYPropSlot1Status text = { trigger = { has_country_flag = DFY_prop_slot_1_busy } localization_key = DFY_prop_slot_1_busy } text = { localization_key = DFY_prop_slot_empty } }
+defined_text = { name = DFYPropSlot2Status text = { trigger = { DFY_prop_slot_2_unlocked = no } localization_key = DFY_prop_slot_2_locked } text = { trigger = { has_country_flag = DFY_prop_slot_2_busy } localization_key = DFY_prop_slot_2_busy } text = { localization_key = DFY_prop_slot_empty } }
+defined_text = { name = DFYPropSlot3Status text = { trigger = { DFY_prop_slot_3_unlocked = no } localization_key = DFY_prop_slot_3_locked } text = { trigger = { has_country_flag = DFY_prop_slot_3_busy } localization_key = DFY_prop_slot_3_busy } text = { localization_key = DFY_prop_slot_empty } }
+defined_text = { name = DFYPropPreviewName text = { trigger = { check_variable = { DFY_prop_preview = 1 } } localization_key = DFY_prop_research } text = { trigger = { check_variable = { DFY_prop_preview = 2 } } localization_key = DFY_prop_industry } text = { trigger = { check_variable = { DFY_prop_preview = 3 } } localization_key = DFY_prop_construction } text = { trigger = { check_variable = { DFY_prop_preview = 4 } } localization_key = DFY_prop_logistics } text = { trigger = { check_variable = { DFY_prop_preview = 5 } } localization_key = DFY_prop_unity } text = { trigger = { check_variable = { DFY_prop_preview = 6 } } localization_key = DFY_prop_army } text = { trigger = { check_variable = { DFY_prop_preview = 7 } } localization_key = DFY_prop_air } text = { trigger = { check_variable = { DFY_prop_preview = 8 } } localization_key = DFY_prop_navy } }
+defined_text = { name = DFYPropPreviewDetails text = { trigger = { check_variable = { DFY_prop_preview = 1 } } localization_key = DFY_prop_research_preview } text = { trigger = { check_variable = { DFY_prop_preview = 2 } } localization_key = DFY_prop_industry_preview } text = { trigger = { check_variable = { DFY_prop_preview = 3 } } localization_key = DFY_prop_construction_preview } text = { trigger = { check_variable = { DFY_prop_preview = 4 } } localization_key = DFY_prop_logistics_preview } text = { trigger = { check_variable = { DFY_prop_preview = 5 } } localization_key = DFY_prop_unity_preview } text = { trigger = { check_variable = { DFY_prop_preview = 6 } } localization_key = DFY_prop_army_preview } text = { trigger = { check_variable = { DFY_prop_preview = 7 } } localization_key = DFY_prop_air_preview } text = { trigger = { check_variable = { DFY_prop_preview = 8 } } localization_key = DFY_prop_navy_preview } }

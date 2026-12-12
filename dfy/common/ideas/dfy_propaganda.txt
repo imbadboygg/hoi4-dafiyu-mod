@@ -1,0 +1,10 @@
+ideas = { country = {
+DFY_prop_research = { picture = DFY_prop_research allowed = { always = yes } removal_cost = -1 modifier = { research_speed_factor = 0.15 land_mastery_gain_factor = 0.15 naval_mastery_gain_factor = 0.15 air_mastery_gain_factor = 0.15 } }
+DFY_prop_industry = { picture = DFY_prop_industry allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_factory = 0.20 production_factory_efficiency_gain_factor = 0.25 } }
+DFY_prop_construction = { picture = DFY_prop_construction allowed = { always = yes } removal_cost = -1 modifier = { production_speed_buildings_factor = 0.25 industry_repair_factor = 0.50 } }
+DFY_prop_logistics = { picture = DFY_prop_logistics allowed = { always = yes } removal_cost = -1 modifier = { supply_consumption_factor = -0.15 supply_factor = 0.15 } }
+DFY_prop_unity = { picture = DFY_prop_unity allowed = { always = yes } removal_cost = -1 modifier = { stability_factor = 0.10 war_support_factor = 0.15 conscription_factor = 0.15 } }
+DFY_prop_army = { picture = DFY_prop_army allowed = { always = yes } removal_cost = -1 modifier = { army_attack_factor = 0.15 army_morale_factor = 0.20 } }
+DFY_prop_air = { picture = DFY_prop_air allowed = { always = yes } removal_cost = -1 modifier = { air_mission_efficiency = 0.10 air_accidents_factor = -0.25 } }
+DFY_prop_navy = { picture = DFY_prop_navy allowed = { always = yes } removal_cost = -1 modifier = { industrial_capacity_dockyard = 0.20 repair_speed_factor = 0.25 } }
+} }

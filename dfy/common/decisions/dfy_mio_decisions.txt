@@ -1,0 +1,25 @@
+DFY_category = {
+DFY_mio_establish = {
+        icon = generic_industry
+        visible = { is_ai = no has_country_flag = DFY_online has_dlc = "Arms Against Tyranny" NOT = { has_country_flag = DFY_mio_established } }
+        available = { is_ai = no has_dlc = "Arms Against Tyranny" has_country_flag = DFY_compute_done }
+        cost = 100
+        ai_will_do = { factor = 0 }
+        complete_effect = { set_country_flag = DFY_mio_established
+country_event = { id = DFY_MIO.1 } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_mio_manual = {
+        icon = generic_research
+        visible = { is_ai = no has_country_flag = DFY_online }
+        available = { is_ai = no has_country_flag = DFY_online }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { country_event = { id = DFY_MIO.2 } }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

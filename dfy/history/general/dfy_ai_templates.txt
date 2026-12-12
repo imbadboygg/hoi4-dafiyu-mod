@@ -1,0 +1,110 @@
+every_possible_country = { limit = { always = no }
+generate_character = {
+            token_base = DFY_ai_doubao
+            name = DFY_ai_doubao
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_doubao small = GFX_idea_DFY_ai_doubao }
+                army = { large = GFX_portrait_DFY_ai_doubao small = GFX_idea_DFY_ai_doubao }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_ai_doubao_advisor
+                allowed = { always = yes }
+                
+                cost = 150
+                traits = { DFY_ai_doubao_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_online }
+                ai_will_do = { factor = 0 }
+            }
+        }
+generate_character = {
+            token_base = DFY_ai_qwen
+            name = DFY_ai_qwen
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_qwen small = GFX_idea_DFY_ai_qwen }
+                army = { large = GFX_portrait_DFY_ai_qwen small = GFX_idea_DFY_ai_qwen }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_ai_qwen_advisor
+                allowed = { always = yes }
+                
+                cost = 200
+                traits = { DFY_ai_qwen_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+                ai_will_do = { factor = 0 }
+            }
+        }
+generate_character = {
+            token_base = DFY_ai_glm
+            name = DFY_ai_glm
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_glm small = GFX_idea_DFY_ai_glm }
+                army = { large = GFX_portrait_DFY_ai_glm small = GFX_idea_DFY_ai_glm }
+            }
+            advisor = {
+                slot = political_advisor
+                idea_token = DFY_ai_glm_advisor
+                allowed = { always = yes }
+                
+                cost = 150
+                traits = { DFY_ai_glm_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+                ai_will_do = { factor = 0 }
+            }
+        }
+generate_character = {
+            token_base = DFY_ai_kimi
+            name = DFY_ai_kimi
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_kimi small = GFX_idea_DFY_ai_kimi }
+                army = { large = GFX_portrait_DFY_ai_kimi small = GFX_idea_DFY_ai_kimi }
+            }
+            advisor = {
+                slot = high_command
+                idea_token = DFY_ai_kimi_advisor
+                allowed = { always = yes }
+                ledger = army
+                cost = 150
+                traits = { DFY_ai_kimi_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done }
+                ai_will_do = { factor = 0 }
+            }
+        }
+generate_character = {
+            token_base = DFY_ai_gpt
+            name = DFY_ai_gpt
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_gpt small = GFX_idea_DFY_ai_gpt }
+                army = { large = GFX_portrait_DFY_ai_gpt small = GFX_idea_DFY_ai_gpt }
+            }
+            advisor = {
+                slot = army_chief
+                idea_token = DFY_ai_gpt_advisor
+                allowed = { always = yes }
+                ledger = army
+                cost = 150
+                traits = { DFY_ai_gpt_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+                ai_will_do = { factor = 0 }
+            }
+        }
+generate_character = {
+            token_base = DFY_ai_claude
+            name = DFY_ai_claude
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_claude small = GFX_idea_DFY_ai_claude }
+                army = { large = GFX_portrait_DFY_ai_claude small = GFX_idea_DFY_ai_claude }
+            }
+            advisor = {
+                slot = theorist
+                idea_token = DFY_ai_claude_theorist_advisor
+                allowed = { always = yes }
+                ledger = army
+                cost = 150
+                traits = { DFY_ai_claude_trait }
+                available = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+                ai_will_do = { factor = 0 }
+            }
+        }
+}

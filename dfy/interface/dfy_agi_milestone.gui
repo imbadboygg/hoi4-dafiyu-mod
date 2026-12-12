@@ -1,0 +1,51 @@
+guiTypes = {
+        containerWindowType = {
+            name = "DFY_agi_super_container"
+            position = { x = -500 y = -350 }
+            size = { width = 1000 height = 700 }
+            Orientation = CENTER
+            moveable = yes
+            show_sound = event_popup
+            background = { name = "DFY_agi_backdrop" spriteType = "GFX_tiled_window" }
+            instantTextboxType = {
+                name = "DFY_agi_eyebrow" position = { x = 20 y = 13 }
+                font = "hoi_18mbs" text = "DFY_agi_super_eyebrow"
+                maxWidth = 960 maxHeight = 24 format = center
+            }
+            instantTextboxType = {
+                name = "DFY_agi_headline" position = { x = 20 y = 40 }
+                font = "hoi_36header" text = "DFY_agi_super_title"
+                maxWidth = 960 maxHeight = 44 format = center
+            }
+            iconType = {
+                name = "DFY_agi_poster" position = { x = 20 y = 90 }
+                spriteType = "GFX_DFY_agi_breakthrough" alwaystransparent = yes
+            }
+            instantTextboxType = {
+                name = "DFY_agi_quote" position = { x = 20 y = 579 }
+                font = "hoi_18mbs" text = "DFY_agi_super_quote"
+                maxWidth = 960 maxHeight = 25 format = center
+            }
+            instantTextboxType = {
+                name = "DFY_agi_credits" position = { x = 20 y = 606 }
+                font = "hoi_16mbs" text = "DFY_agi_super_credits"
+                maxWidth = 960 maxHeight = 21 format = center
+            }
+            instantTextboxType = {
+                name = "DFY_agi_reward" position = { x = 20 y = 631 }
+                font = "hoi_16mbs" text = "[ROOT.DFYGetAGISuperReward]"
+                maxWidth = 960 maxHeight = 23 format = center
+            }
+            buttonType = {
+                name = "DFY_agi_accept" position = { x = 350 y = 654 }
+                quadTextureSprite = "GFX_event_option_entry"
+                buttonFont = "hoi_18mbs" buttonText = "DFY_agi_super_close"
+                tooltip = "DFY_agi_super_close_tt" clicksound = click_default
+            }
+            buttonType = {
+                name = "DFY_agi_close" position = { x = 968 y = 12 }
+                quadTextureSprite = "GFX_closebutton" buttonText = ""
+                tooltip = "DFY_agi_super_close_tt" clicksound = click_close
+            }
+        }
+    }

@@ -1,0 +1,4 @@
+spriteTypes = {
+        spriteType = { name = "GFX_idea_DFY_ai_development" texturefile = "gfx/interface/ideas/idea_DFY_ai_development.dds" }
+        spriteType = { name = "GFX_idea_DFY_compute_shortage" texturefile = "gfx/interface/ideas/idea_DFY_compute_shortage.dds" }
+    }

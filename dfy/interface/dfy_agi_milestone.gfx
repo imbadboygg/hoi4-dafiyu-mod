@@ -1,0 +1,4 @@
+spriteTypes = {
+        spriteType = { name = "GFX_DFY_agi_breakthrough" texturefile = "gfx/interface/dfy_agi/agi_breakthrough.dds" }
+        spriteType = { name = "GFX_idea_DFY_open_source_victory" texturefile = "gfx/interface/ideas/dfy_open_source_victory.dds" }
+    }

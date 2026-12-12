@@ -1,0 +1,23 @@
+guiTypes = {
+        containerWindowType = {
+            name = "DFY_switch_container"
+            position = { x = 18 y = 58 }
+            size = { width = 156 height = 240 }
+iconType = { name = "DFY_portrait_01" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_01" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_02" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_02" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_03" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_03" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_04" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_04" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_05" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_05" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_06" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_06" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+iconType = { name = "DFY_portrait_07" position = { x = 0 y = 0 } spriteType = "GFX_portrait_DFY_dafiyu_07" pdx_tooltip = "DFY_portrait_leader_trait_tt" }
+            iconType = { name = "DFY_nameplate" position = { x = 0 y = 204 } spriteType = "GFX_DFY_display_nameplate" }
+            instantTextboxType = {
+                name = "DFY_display_name" position = { x = 0 y = 204 } font = "hoi_18mbs"
+                text = "DFY_dafiyu" maxWidth = 156 maxHeight = 36 format = center vertical_alignment = center
+            }
+            buttonType = {
+                name = "DFY_switch_button" position = { x = 124 y = 172 }
+                quadTextureSprite = "GFX_button_DFY_switch" buttonText = "" tooltip = "DFY_switch_button_tt" clicksound = click_default
+            }
+        }
+    }

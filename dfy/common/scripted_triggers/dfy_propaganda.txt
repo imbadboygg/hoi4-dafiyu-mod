@@ -1,0 +1,15 @@
+DFY_prop_slot_2_unlocked = { OR = { has_country_flag = DFY_iteration_done has_country_flag = DFY_finalized } }
+DFY_prop_slot_3_unlocked = { has_country_flag = DFY_finalized }
+DFY_prop_has_space = { OR = {
+        NOT = { has_country_flag = DFY_prop_slot_1_busy }
+        AND = { DFY_prop_slot_2_unlocked = yes NOT = { has_country_flag = DFY_prop_slot_2_busy } }
+        AND = { DFY_prop_slot_3_unlocked = yes NOT = { has_country_flag = DFY_prop_slot_3_busy } }
+    } }
+DFY_prop_ready_research = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized   DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_research } NOT = { has_idea = DFY_prop_research } }
+DFY_prop_ready_industry = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_compute_done  DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_industry } NOT = { has_idea = DFY_prop_industry } }
+DFY_prop_ready_construction = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_compute_done  DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_construction } NOT = { has_idea = DFY_prop_construction } }
+DFY_prop_ready_logistics = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_data_done  DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_logistics } NOT = { has_idea = DFY_prop_logistics } }
+DFY_prop_ready_unity = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized   DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_unity } NOT = { has_idea = DFY_prop_unity } }
+DFY_prop_ready_army = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_iteration_done has_war = yes DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_army } NOT = { has_idea = DFY_prop_army } }
+DFY_prop_ready_air = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_iteration_done has_war = yes DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_air } NOT = { has_idea = DFY_prop_air } }
+DFY_prop_ready_navy = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_prop_initialized has_country_flag = DFY_data_done any_owned_state = { naval_base > 0 } DFY_prop_has_space = yes NOT = { has_country_flag = DFY_prop_lock_navy } NOT = { has_idea = DFY_prop_navy } }

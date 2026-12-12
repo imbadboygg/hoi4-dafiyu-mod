@@ -1,0 +1,16 @@
+spriteTypes = {
+spriteType = { name = "GFX_portrait_DFY_ai_doubao_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_doubao_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_doubao_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_doubao_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_qwen_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_qwen_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_qwen_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_qwen_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_glm_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_glm_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_glm_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_glm_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_kimi_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_kimi_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_kimi_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_kimi_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_gpt_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_gpt_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_gpt_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_gpt_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_ai_claude_military" texturefile = "gfx/leaders/DFY_AI/portrait_DFY_ai_claude_military.dds" }
+spriteType = { name = "GFX_idea_DFY_ai_claude_military" texturefile = "gfx/interface/ideas/idea_DFY_ai_claude_military.dds" }
+spriteType = { name = "GFX_portrait_DFY_dafiyu_07" texturefile = "gfx/leaders/DFY/portrait_DFY_dafiyu_07.dds" }
+spriteType = { name = "GFX_idea_DFY_dafiyu_07" texturefile = "gfx/interface/ideas/idea_DFY_dafiyu_07.dds" }
+}

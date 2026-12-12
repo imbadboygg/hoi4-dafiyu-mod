@@ -1,0 +1,30 @@
+spriteTypes = {
+spriteType = { name = "GFX_DFY_prop_research_small" texturefile = "gfx/interface/dfy_propaganda/research_small.dds" }
+spriteType = { name = "GFX_DFY_prop_research_large" texturefile = "gfx/interface/dfy_propaganda/research_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_research" texturefile = "gfx/interface/dfy_propaganda/research_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_industry_small" texturefile = "gfx/interface/dfy_propaganda/industry_small.dds" }
+spriteType = { name = "GFX_DFY_prop_industry_large" texturefile = "gfx/interface/dfy_propaganda/industry_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_industry" texturefile = "gfx/interface/dfy_propaganda/industry_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_construction_small" texturefile = "gfx/interface/dfy_propaganda/construction_small.dds" }
+spriteType = { name = "GFX_DFY_prop_construction_large" texturefile = "gfx/interface/dfy_propaganda/construction_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_construction" texturefile = "gfx/interface/dfy_propaganda/construction_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_logistics_small" texturefile = "gfx/interface/dfy_propaganda/logistics_small.dds" }
+spriteType = { name = "GFX_DFY_prop_logistics_large" texturefile = "gfx/interface/dfy_propaganda/logistics_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_logistics" texturefile = "gfx/interface/dfy_propaganda/logistics_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_unity_small" texturefile = "gfx/interface/dfy_propaganda/unity_small.dds" }
+spriteType = { name = "GFX_DFY_prop_unity_large" texturefile = "gfx/interface/dfy_propaganda/unity_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_unity" texturefile = "gfx/interface/dfy_propaganda/unity_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_army_small" texturefile = "gfx/interface/dfy_propaganda/army_small.dds" }
+spriteType = { name = "GFX_DFY_prop_army_large" texturefile = "gfx/interface/dfy_propaganda/army_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_army" texturefile = "gfx/interface/dfy_propaganda/army_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_air_small" texturefile = "gfx/interface/dfy_propaganda/air_small.dds" }
+spriteType = { name = "GFX_DFY_prop_air_large" texturefile = "gfx/interface/dfy_propaganda/air_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_air" texturefile = "gfx/interface/dfy_propaganda/air_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_navy_small" texturefile = "gfx/interface/dfy_propaganda/navy_small.dds" }
+spriteType = { name = "GFX_DFY_prop_navy_large" texturefile = "gfx/interface/dfy_propaganda/navy_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_navy" texturefile = "gfx/interface/dfy_propaganda/navy_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_industry_b_small" texturefile = "gfx/interface/dfy_propaganda/industry_b_small.dds" }
+spriteType = { name = "GFX_DFY_prop_industry_b_large" texturefile = "gfx/interface/dfy_propaganda/industry_b_large.dds" }
+spriteType = { name = "GFX_idea_DFY_prop_industry_b" texturefile = "gfx/interface/dfy_propaganda/industry_b_idea.dds" }
+spriteType = { name = "GFX_DFY_prop_empty" texturefile = "gfx/interface/dfy_propaganda/empty.dds" }
+}

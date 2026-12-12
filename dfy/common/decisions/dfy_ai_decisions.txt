@@ -1,0 +1,24 @@
+DFY_category = {
+DFY_sync_ai_companions = {
+        icon = generic_political_discourse
+        visible = { is_ai = no has_country_flag = DFY_online OR = { AND = { has_country_flag = DFY_online NOT = { has_country_flag = DFY_ai_doubao_connected } } AND = { has_country_flag = DFY_compute_done NOT = { has_country_flag = DFY_ai_qwen_connected } } AND = { has_country_flag = DFY_compute_done NOT = { has_country_flag = DFY_ai_glm_connected } } AND = { has_country_flag = DFY_data_done NOT = { has_country_flag = DFY_ai_kimi_connected } } AND = { has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_ai_gpt_connected } } AND = { has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_ai_claude_connected } } } }
+        available = { is_ai = no custom_trigger_tooltip = { tooltip = DFY_avatar_ready_tt DFY_avatar_exists = yes } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_sync_ai_roster = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+DFY_reassign_claude = {
+        icon = generic_military
+        visible = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done any_character = { has_trait = DFY_ai_claude_trait OR = { has_advisor_role = navy_chief has_advisor_role = high_command } } }
+        available = { is_ai = no any_character = { has_trait = DFY_ai_claude_trait OR = { has_advisor_role = navy_chief has_advisor_role = high_command } } }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_reassign_claude_theorist = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

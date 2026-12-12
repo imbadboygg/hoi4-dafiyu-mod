@@ -1,0 +1,11 @@
+every_possible_country = { limit = { always = no }
+        generate_character = {
+            token_base = DFY_dafiyu_display
+            name = DFY_dafiyu
+            portraits = {
+                civilian = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+                army = { large = GFX_portrait_DFY_dafiyu_01 small = GFX_idea_DFY_dafiyu_04 }
+            }
+            advisor = { slot = political_advisor idea_token = DFY_advisor allowed = { always = yes } cost = 100 traits = { DFY_agi_advisor } }
+        }
+    }

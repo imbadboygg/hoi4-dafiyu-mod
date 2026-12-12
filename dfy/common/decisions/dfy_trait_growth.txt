@@ -1,0 +1,13 @@
+DFY_category = {
+DFY_sync_trait_growth_decision = {
+        icon = DFY_terminal
+        visible = { is_ai = no has_country_flag = DFY_online DFY_trait_growth_mismatch = yes }
+        available = { is_ai = no has_country_flag = DFY_online DFY_trait_growth_mismatch = yes }
+        cost = 0
+        ai_will_do = { factor = 0 }
+        complete_effect = { DFY_sync_trait_growth = yes }
+        fire_only_once = no
+
+days_re_enable = 0
+    }
+}

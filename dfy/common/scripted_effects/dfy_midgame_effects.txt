@@ -1,0 +1,42 @@
+DFY_show_growth_compute = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done NOT = { has_country_flag = DFY_growth_compute_seen } }
+                set_country_flag = DFY_growth_compute_seen
+                country_event = { id = DFY.201 }
+            }
+        }
+DFY_show_growth_data = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done NOT = { has_country_flag = DFY_growth_data_seen } }
+                set_country_flag = DFY_growth_data_seen
+                country_event = { id = DFY.202 }
+            }
+        }
+DFY_show_growth_iteration = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_growth_iteration_seen } }
+                set_country_flag = DFY_growth_iteration_seen
+                country_event = { id = DFY.203 }
+            }
+        }
+DFY_show_epilogue_full = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_finalized has_country_flag = DFY_full_contract NOT = { has_country_flag = DFY_epilogue_seen } }
+                set_country_flag = DFY_epilogue_seen
+                country_event = { id = DFY.211 }
+            }
+        }
+DFY_show_epilogue_controlled = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_finalized has_country_flag = DFY_controlled_contract NOT = { has_country_flag = DFY_epilogue_seen } }
+                set_country_flag = DFY_epilogue_seen
+                country_event = { id = DFY.212 }
+            }
+        }
+DFY_read_missing_memory = { if = { limit = { is_ai = no has_country_flag = DFY_online }
+if = { limit = { has_country_flag = DFY_compute_done NOT = { has_country_flag = DFY_growth_compute_seen } } DFY_show_growth_compute = yes }
+else_if = { limit = { has_country_flag = DFY_data_done NOT = { has_country_flag = DFY_growth_data_seen } } DFY_show_growth_data = yes }
+else_if = { limit = { has_country_flag = DFY_iteration_done NOT = { has_country_flag = DFY_growth_iteration_seen } } DFY_show_growth_iteration = yes }
+else_if = { limit = { has_country_flag = DFY_finalized has_country_flag = DFY_full_contract NOT = { has_country_flag = DFY_epilogue_seen } } DFY_show_epilogue_full = yes }
+else_if = { limit = { has_country_flag = DFY_finalized has_country_flag = DFY_controlled_contract NOT = { has_country_flag = DFY_epilogue_seen } } DFY_show_epilogue_controlled = yes }
+} }

@@ -1,0 +1,11 @@
+scripted_gui = {
+        DFY_agi_super_event = {
+            context_type = player_context
+            window_name = "DFY_agi_super_container"
+            visible = { is_ai = no has_country_flag = DFY_agi_super_visible }
+            effects = {
+                DFY_agi_accept_click = { DFY_close_agi_super_event = yes }
+                DFY_agi_close_click = { DFY_close_agi_super_event = yes }
+            }
+        }
+    }

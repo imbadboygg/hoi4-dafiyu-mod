@@ -1,0 +1,69 @@
+DFY_refresh_ai_portraits = {
+        if = { limit = { is_ai = no has_country_flag = DFY_online }
+    every_character = {
+            limit = { has_trait = DFY_ai_doubao_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_doubao_military small = GFX_idea_DFY_ai_doubao_military }
+                army = { large = GFX_portrait_DFY_ai_doubao_military small = GFX_idea_DFY_ai_doubao_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_doubao small = GFX_idea_DFY_ai_doubao }
+                army = { large = GFX_portrait_DFY_ai_doubao small = GFX_idea_DFY_ai_doubao }
+            } }
+        }
+every_character = {
+            limit = { has_trait = DFY_ai_qwen_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_qwen_military small = GFX_idea_DFY_ai_qwen_military }
+                army = { large = GFX_portrait_DFY_ai_qwen_military small = GFX_idea_DFY_ai_qwen_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_qwen small = GFX_idea_DFY_ai_qwen }
+                army = { large = GFX_portrait_DFY_ai_qwen small = GFX_idea_DFY_ai_qwen }
+            } }
+        }
+every_character = {
+            limit = { has_trait = DFY_ai_glm_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_glm_military small = GFX_idea_DFY_ai_glm_military }
+                army = { large = GFX_portrait_DFY_ai_glm_military small = GFX_idea_DFY_ai_glm_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_glm small = GFX_idea_DFY_ai_glm }
+                army = { large = GFX_portrait_DFY_ai_glm small = GFX_idea_DFY_ai_glm }
+            } }
+        }
+every_character = {
+            limit = { has_trait = DFY_ai_kimi_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_kimi_military small = GFX_idea_DFY_ai_kimi_military }
+                army = { large = GFX_portrait_DFY_ai_kimi_military small = GFX_idea_DFY_ai_kimi_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_kimi small = GFX_idea_DFY_ai_kimi }
+                army = { large = GFX_portrait_DFY_ai_kimi small = GFX_idea_DFY_ai_kimi }
+            } }
+        }
+every_character = {
+            limit = { has_trait = DFY_ai_gpt_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_gpt_military small = GFX_idea_DFY_ai_gpt_military }
+                army = { large = GFX_portrait_DFY_ai_gpt_military small = GFX_idea_DFY_ai_gpt_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_gpt small = GFX_idea_DFY_ai_gpt }
+                army = { large = GFX_portrait_DFY_ai_gpt small = GFX_idea_DFY_ai_gpt }
+            } }
+        }
+every_character = {
+            limit = { has_trait = DFY_ai_claude_trait }
+            if = { limit = { PREV = { has_country_flag = DFY_ai_military_outfits } } set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_claude_military small = GFX_idea_DFY_ai_claude_military }
+                army = { large = GFX_portrait_DFY_ai_claude_military small = GFX_idea_DFY_ai_claude_military }
+            } }
+            else = { set_portraits = {
+                civilian = { large = GFX_portrait_DFY_ai_claude small = GFX_idea_DFY_ai_claude }
+                army = { large = GFX_portrait_DFY_ai_claude small = GFX_idea_DFY_ai_claude }
+            } }
+        }
+} }

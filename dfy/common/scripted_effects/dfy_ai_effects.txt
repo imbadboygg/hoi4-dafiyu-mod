@@ -1,0 +1,167 @@
+DFY_connect_ai_doubao = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_online }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_doubao_created } }
+                    generate_character = { token_base = DFY_ai_doubao }
+                    set_country_flag = DFY_ai_doubao_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_doubao_trait }
+            set_character_flag = DFY_ai_doubao
+            PREV = { set_variable = { DFY_ai_doubao_character = PREV } set_country_flag = DFY_ai_doubao_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_doubao_connected NOT = { has_country_flag = DFY_ai_doubao_introduced } }
+                    set_country_flag = DFY_ai_doubao_introduced
+                    country_event = { id = DFY.101 }
+                    log = "DFY_AI: connected doubao in [ROOT.GetTag], name=[?DFY_ai_doubao_character.GetName]"
+                }
+            }
+        }
+DFY_connect_ai_qwen = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_qwen_created } }
+                    generate_character = { token_base = DFY_ai_qwen }
+                    set_country_flag = DFY_ai_qwen_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_qwen_trait }
+            set_character_flag = DFY_ai_qwen
+            PREV = { set_variable = { DFY_ai_qwen_character = PREV } set_country_flag = DFY_ai_qwen_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_qwen_connected NOT = { has_country_flag = DFY_ai_qwen_introduced } }
+                    set_country_flag = DFY_ai_qwen_introduced
+                    country_event = { id = DFY.102 }
+                    log = "DFY_AI: connected qwen in [ROOT.GetTag], name=[?DFY_ai_qwen_character.GetName]"
+                }
+            }
+        }
+DFY_connect_ai_glm = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_compute_done }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_glm_created } }
+                    generate_character = { token_base = DFY_ai_glm }
+                    set_country_flag = DFY_ai_glm_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_glm_trait }
+            set_character_flag = DFY_ai_glm
+            PREV = { set_variable = { DFY_ai_glm_character = PREV } set_country_flag = DFY_ai_glm_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_glm_connected NOT = { has_country_flag = DFY_ai_glm_introduced } }
+                    set_country_flag = DFY_ai_glm_introduced
+                    country_event = { id = DFY.103 }
+                    log = "DFY_AI: connected glm in [ROOT.GetTag], name=[?DFY_ai_glm_character.GetName]"
+                }
+            }
+        }
+DFY_connect_ai_kimi = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_data_done }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_kimi_created } }
+                    generate_character = { token_base = DFY_ai_kimi }
+                    set_country_flag = DFY_ai_kimi_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_kimi_trait }
+            set_character_flag = DFY_ai_kimi
+            PREV = { set_variable = { DFY_ai_kimi_character = PREV } set_country_flag = DFY_ai_kimi_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_kimi_connected NOT = { has_country_flag = DFY_ai_kimi_introduced } }
+                    set_country_flag = DFY_ai_kimi_introduced
+                    country_event = { id = DFY.104 }
+                    log = "DFY_AI: connected kimi in [ROOT.GetTag], name=[?DFY_ai_kimi_character.GetName]"
+                }
+            }
+        }
+DFY_connect_ai_gpt = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_gpt_created } }
+                    generate_character = { token_base = DFY_ai_gpt }
+                    set_country_flag = DFY_ai_gpt_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_gpt_trait }
+            set_character_flag = DFY_ai_gpt
+            PREV = { set_variable = { DFY_ai_gpt_character = PREV } set_country_flag = DFY_ai_gpt_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_gpt_connected NOT = { has_country_flag = DFY_ai_gpt_introduced } }
+                    set_country_flag = DFY_ai_gpt_introduced
+                    country_event = { id = DFY.105 }
+                    log = "DFY_AI: connected gpt in [ROOT.GetTag], name=[?DFY_ai_gpt_character.GetName]"
+                }
+            }
+        }
+DFY_connect_ai_claude = {
+            if = {
+                limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+                if = {
+                    limit = { NOT = { has_country_flag = DFY_ai_claude_created } }
+                    generate_character = { token_base = DFY_ai_claude }
+                    set_country_flag = DFY_ai_claude_created
+                }
+                every_character = {
+            limit = { has_trait = DFY_ai_claude_trait }
+            set_character_flag = DFY_ai_claude
+            PREV = { set_variable = { DFY_ai_claude_character = PREV } set_country_flag = DFY_ai_claude_connected }
+        }
+                if = {
+                    limit = { has_country_flag = DFY_ai_claude_connected NOT = { has_country_flag = DFY_ai_claude_introduced } }
+                    set_country_flag = DFY_ai_claude_introduced
+                    country_event = { id = DFY.106 }
+                    log = "DFY_AI: connected claude in [ROOT.GetTag], name=[?DFY_ai_claude_character.GetName]"
+                }
+            }
+        }
+DFY_sync_ai_roster = { if = { limit = { is_ai = no has_country_flag = DFY_online }
+DFY_connect_ai_doubao = yes
+DFY_connect_ai_qwen = yes
+DFY_connect_ai_glm = yes
+DFY_connect_ai_kimi = yes
+DFY_connect_ai_gpt = yes
+DFY_connect_ai_claude = yes
+DFY_refresh_ai_portraits = yes
+} }
+DFY_reassign_claude_theorist = {
+        if = {
+            limit = { is_ai = no has_country_flag = DFY_online has_country_flag = DFY_iteration_done }
+            every_character = {
+                limit = { has_trait = DFY_ai_claude_trait OR = { has_advisor_role = navy_chief has_advisor_role = high_command } }
+                if = {
+                    limit = { NOT = { has_advisor_role = theorist } }
+                    add_advisor_role = {
+                        advisor = {
+                            slot = theorist ledger = army
+                            idea_token = DFY_ai_claude_theorist_advisor
+                            cost = 150
+                            traits = { DFY_ai_claude_trait }
+                        }
+                    }
+                }
+                if = {
+                    limit = { has_advisor_role = theorist }
+                    PREV = {
+                        if = {
+                            limit = { has_idea_with_trait = DFY_ai_claude_trait NOT = { has_country_flag = DFY_claude_theorist_refunded } }
+                            add_political_power = 150
+                            set_country_flag = DFY_claude_theorist_refunded
+                        }
+                    }
+                    if = { limit = { has_advisor_role = navy_chief } remove_advisor_role = { slot = navy_chief } }
+                    if = { limit = { has_advisor_role = high_command } remove_advisor_role = { slot = high_command } }
+                }
+            }
+        }
+    }
+DFY_reassign_claude_command = { DFY_reassign_claude_theorist = yes }

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+.coverage
+
+# 本地检查与打包产物
+.build-stage/
+/发行包/
+/工坊发布/
+/协作/
+/reports/
+结构检查结果.json
+军工组织验证报告.json
+*.report.json
+*.log
+
+# 本地配置、临时文件与系统缓存
+.model-desk/
+.env
+.env.*
+*.bak*
+*.tmp
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store

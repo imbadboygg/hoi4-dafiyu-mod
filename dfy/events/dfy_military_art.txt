@@ -1,0 +1,15 @@
+add_namespace = DFY
+country_event = {
+        id = DFY.301
+        title = DFY.301.t
+        desc = DFY.301.d
+        is_triggered_only = yes
+        option = { name = DFY.301.a set_country_flag = DFY_ai_military_outfits DFY_refresh_ai_portraits = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_ai_portraits } } option = { name = DFY.301.b clr_country_flag = DFY_ai_military_outfits DFY_refresh_ai_portraits = yes hidden_effect = { remove_decision_on_cooldown = DFY_choose_ai_portraits } } option = { name = DFY.301.c hidden_effect = { remove_decision_on_cooldown = DFY_choose_ai_portraits } }
+    }
+country_event = {
+        id = DFY.302
+        title = DFY.302.t
+        desc = DFY.302.d
+        is_triggered_only = yes
+        option = { name = DFY.302.a  }
+    }

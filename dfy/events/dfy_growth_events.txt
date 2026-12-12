@@ -1,0 +1,36 @@
+add_namespace = DFY
+country_event = {
+        id = DFY.201
+        title = DFY.201.t
+        desc = DFY.201.d
+        is_triggered_only = yes
+        option = { name = DFY.201.a hidden_effect = { remove_decision_on_cooldown = DFY_read_memories } }
+    }
+country_event = {
+        id = DFY.202
+        title = DFY.202.t
+        desc = DFY.202.d
+        is_triggered_only = yes
+        option = { name = DFY.202.a hidden_effect = { remove_decision_on_cooldown = DFY_read_memories } }
+    }
+country_event = {
+        id = DFY.203
+        title = DFY.203.t
+        desc = DFY.203.d
+        is_triggered_only = yes
+        option = { name = DFY.203.a hidden_effect = { remove_decision_on_cooldown = DFY_read_memories } }
+    }
+country_event = {
+        id = DFY.211
+        title = DFY.211.t
+        desc = DFY.211.d
+        is_triggered_only = yes
+        option = { name = DFY.211.a DFY_show_agi_super_event = yes hidden_effect = { remove_decision_on_cooldown = DFY_read_memories } }
+    }
+country_event = {
+        id = DFY.212
+        title = DFY.212.t
+        desc = DFY.212.d
+        is_triggered_only = yes
+        option = { name = DFY.212.a DFY_show_agi_super_event = yes hidden_effect = { remove_decision_on_cooldown = DFY_read_memories } }
+    }

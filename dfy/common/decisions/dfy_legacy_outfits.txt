@@ -1,0 +1,50 @@
+DFY_category = {
+DFY_skin_01 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+DFY_skin_02 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+DFY_skin_03 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+DFY_skin_04 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+DFY_skin_05 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+DFY_skin_06 = {
+            icon = DFY_appearance
+            visible = { is_ai = no always = no }
+            available = { is_ai = no always = no }
+            cost = 0 ai_will_do = { factor = 0 }
+            complete_effect = { }
+            fire_only_once = no days_re_enable = 0
+        }
+}
